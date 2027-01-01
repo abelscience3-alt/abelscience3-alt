@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Abel!
 
-<!--
-**abelscience3-alt/abelscience3-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer | Technology Builder | Engineering Enthusiast
 
-Here are some ideas to get you started:
+I enjoy understanding how things work and turning ideas into practical solutions through software and engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in building technology, exploring complex problems, and creating systems that provide real value.
+
+- Building software products and engineering projects.
+- Exploring AI, robotics, physics, and computational simulation.
+- Working with C++, Python, JavaScript, and modern development tools.
+- Interested in collaborating with engineers, founders, and technology enthusiasts.
+
+**Always learning. Always building. Always exploring.**
